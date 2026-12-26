@@ -49,6 +49,7 @@ Whether you're experimenting, researching, or just playing around with voice syn
 - Capabilities: Text-to-speech, Multi-lingual, Predefined Voices
 - Languages supported: American English (a), British English (b), Spanish (es), French (fr-fr), Hindi (hi), Italian (it), Japanese (ja), Brazilian Portuguese (pt-br), Mandarin Chinese (zh)
 - Reason for recommendation: Very high-quality generation with multi-lingual support.
+- Full-Cast EPUB / Long-Form Audiobook Batch Notebook (MIT): [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ouba-studio/ouba-extensions/blob/main/notebooks/ao3_epub_to_fullcast_audiobook.ipynb) ([ouba-studio/ouba-extensions](https://github.com/ouba-studio/ouba-extensions) · [Browser WebGPU Studio](https://www.ouba.art/tools/story-to-audiobook))
 
 ### Dia 1.6B TTS
 - Added at 2025-05-19
